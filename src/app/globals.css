@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/*
+ * Breakpoints match the old mediaqueries.css (600px / 1200px / 1400px).
+ * Tailwind is mobile-first, so:
+ *   (no prefix) = phones (< 600px)
+ *   sm:         = 600px and up
+ *   xl:         = 1200px and up (desktop nav, side-by-side layouts)
+ *   2xl:        = 1400px and up
+ */
+@theme {
+  --font-sans: var(--font-poppins), sans-serif;
+
+  --breakpoint-sm: 37.5rem;
+  --breakpoint-xl: 75rem;
+  --breakpoint-2xl: 87.5rem;
+
+  --color-ink: rgb(53, 53, 53);
+  --color-muted: rgb(85, 85, 85);
+  --color-line: rgb(163, 163, 163);
+  --color-underline: rgb(181, 181, 181);
+  --color-surface: rgb(250, 250, 250);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  p {
+    color: var(--color-muted);
+  }
+}
